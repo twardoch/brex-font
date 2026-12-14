@@ -1,24 +1,19 @@
 name: Font validation
-
 on:
   push:
   pull_request:
   workflow_dispatch:
-
 jobs:
   validate:
     name: Validate font binaries
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Install tooling
         run: pip install fonttools fontbakery
-
       - name: Collect committed fonts
         id: collect
         run: |
@@ -36,7 +31,6 @@ jobs:
               echo "EOF"
             } >> "$GITHUB_OUTPUT"
           fi
-
       - name: Sanity-check each font opens
         if: steps.collect.outputs.found != ''
         run: |
@@ -45,7 +39,6 @@ jobs:
             echo "== $f =="
             python -c "from fontTools.ttLib import TTFont; TTFont('$f').get('head')"
           done
-
       - name: fontbakery universal profile
         if: steps.collect.outputs.found != ''
         run: |

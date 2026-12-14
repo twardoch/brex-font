@@ -1,6 +1,7 @@
 # Brex Font TODO List
 
 ## Modernization pass (2026-07)
+
 - [x] Complete the truncated README (build steps, license, credits) per STYLE_GUIDE
 - [x] Add OFL.txt (SIL OFL 1.1) with IBM Plex + Brex attribution
 - [x] Add font-validation CI (.github/workflows/ci.yml)
@@ -11,6 +12,7 @@
 - [x] Remove stray tooling artifacts (md.txt, REFACTOR_FILELIST.txt, llms.txt)
 
 ## Phase 1: Foundation
+
 - [ ] Create proper directory structure (sources/, fonts/, documentation/, scripts/, tests/, specimens/)
 - [ ] Move UFO files from dev/01-ufo/ to sources/
 - [ ] Archive FontLab files to legacy/ directory
@@ -23,6 +25,7 @@
 - [ ] Test basic font generation from UFO sources
 
 ## Phase 2: Identity & Differentiation
+
 - [ ] Analyze differences between IBM Plex Mono and existing BrexMono files
 - [ ] Document design decisions and target use cases
 - [ ] Create comparison specimens (Brex vs IBM Plex)
@@ -33,6 +36,7 @@
 - [ ] Create proper copyright and license attribution
 
 ## Phase 3: Quality & Testing
+
 - [ ] Set up fontbakery configuration
 - [ ] Create automated testing scripts
 - [ ] Generate font proofs and specimens
@@ -43,6 +47,7 @@
 - [ ] Set up regression testing
 
 ## Phase 4: Documentation & Release
+
 - [ ] Write comprehensive README.md
 - [ ] Create installation guides for each platform
 - [ ] Write CONTRIBUTING.md
@@ -54,6 +59,7 @@
 - [ ] Write initial release notes
 
 ## Phase 5: Launch & Distribution
+
 - [ ] Create GitHub Release for v1.0.0
 - [ ] Publish to npm registry
 - [ ] Submit to Homebrew
@@ -64,6 +70,7 @@
 - [ ] Monitor initial user feedback
 
 ## Future Enhancements
+
 - [ ] Add more weights (Light, Medium, Heavy)
 - [ ] Create italic variants for all weights
 - [ ] Implement programming ligatures
@@ -74,6 +81,7 @@
 - [ ] Create display version for headings
 
 ## Maintenance Tasks
+
 - [ ] Set up dependency update automation
 - [ ] Create security policy
 - [ ] Establish release schedule
